@@ -18,3 +18,4 @@
 	
         avconv 2>&1| grep version | awk '{print $3}'
 
+> 参考文档：https://javablog.net/page/276/install-ffmpeg-ubuntu1404-under-avconv.html

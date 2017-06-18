@@ -156,3 +156,5 @@ iptables -I INPUT -m state --state NEW -m tcp -p udp --dport 本地监听DNS端�
 # 删除防火墙规则，内容一样把 -I 换成 -D 就行了：
 iptables -D INPUT -m state --state NEW -m tcp -p udp --dport 本地监听DNS端口 -j ACCEPT
 ```
+
+> 来自：https://doub.bid/dowsdns-jc2/

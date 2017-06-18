@@ -163,5 +163,6 @@ cd /root/dowsDNS
 # 进入dowsDNS目录（如果安装目录不一样请自行替换）
  
 python update.py
+```
 
 > 来自：https://doub.bid/dowsdns-jc2/

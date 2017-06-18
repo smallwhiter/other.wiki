@@ -156,5 +156,12 @@ iptables -I INPUT -m state --state NEW -m tcp -p udp --dport 本地监听DNS端�
 # 删除防火墙规则，内容一样把 -I 换成 -D 就行了：
 iptables -D INPUT -m state --state NEW -m tcp -p udp --dport 本地监听DNS端口 -j ACCEPT
 ```
+- 升级 dowsDNS
+
+```
+cd /root/dowsDNS
+# 进入dowsDNS目录（如果安装目录不一样请自行替换）
+ 
+python update.py
 
 > 来自：https://doub.bid/dowsdns-jc2/
